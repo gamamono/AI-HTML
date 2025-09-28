@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>我的自我介紹</title>
+</head>
+<body>
+
+  <h1>姓名:康育佑</h1>
+
+<p>來自桃園,畢業於內壢高中</p>
+	
+  <h2>興趣</h2>
+  <ul>
+	  <li> 看動漫(也會看冷門番)</li>
+	  <li>看hololive</li>
+	  <li> 打球(常見的球類都會打)</li>
+	  <li> 打遊戲王(拿娛樂牌組比較多,但最近碼雷人太強大,開始組天才麻將少女)</li>
+  </ul>
+  <h3>謝謝大家</h3>
+	  <li> 歡迎找我聊天</li>
+</body> 
+</html>
